@@ -8,6 +8,9 @@
 * Plugin Git para Visual Studio 2012
  * https://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c
 
+## Nomenclatura estandar de procedures para T-SQL
+* https://www.mssqltips.com/sqlservertutorial/169/naming-conventions-for-sql-server-stored-procedures/
+
 ## Descripción general
 Mediante este trabajo práctico se intenta simular la migración y remoción de un
 viejo sistema de compra on-line.
