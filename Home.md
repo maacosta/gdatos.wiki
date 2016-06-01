@@ -10,6 +10,11 @@
 
 ## Nomenclatura estandar de procedures para T-SQL
 * https://www.mssqltips.com/sqlservertutorial/169/naming-conventions-for-sql-server-stored-procedures/
+Ejemplo: 
+* Entidad/Tabla: Rol
+* Accion: Get (Obtener)
+* Filtro: Id de la tabla Usuario
+spGetRolByIdUser(@idUser int)
 
 ## Descripción general
 Mediante este trabajo práctico se intenta simular la migración y remoción de un
